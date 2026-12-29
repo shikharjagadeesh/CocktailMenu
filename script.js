@@ -34,17 +34,20 @@ function renderDrinkCard(drink) {
   `;
 }
 
+const catalog = Array.isArray(window.DRINKS) ? window.DRINKS : [];
+
 if (menuRoot) {
-  const sections = Array.isArray(window.MENU_SECTIONS) ? window.MENU_SECTIONS : [];
+  const sections = [
+    { title: "Signature Cocktails", drinks: catalog.filter((drink) => drink.signature === true) },
+    { title: "Classics", drinks: catalog.filter((drink) => drink.classic === true) },
+  ];
   menuRoot.innerHTML = sections
     .map(
       (section) => `
       <section class="menu-section section-block">
         <h2>${safeText(section.title)}</h2>
         <div class="drink-list">
-          ${(Array.isArray(section.drinks) ? section.drinks : [])
-            .map((drink) => renderDrinkCard(drink))
-            .join("")}
+          ${section.drinks.map(renderDrinkCard).join("")}
         </div>
       </section>
     `
@@ -56,7 +59,7 @@ if (secretMenuRoot) {
   const secretMenu = window.SECRET_MENU || {};
   const title = safeText(secretMenu.title) || "Secret Menu";
   const password = safeText(secretMenu.password);
-  const drinks = Array.isArray(secretMenu.drinks) ? secretMenu.drinks : [];
+  const drinks = catalog.filter((drink) => drink.secret === true);
 
   secretMenuRoot.innerHTML = `
     <section class="menu-section section-block secret-menu-section">
@@ -136,7 +139,7 @@ if (bottleRoot) {
 }
 
 if (archivesRoot) {
-  const archivedDrinks = Array.isArray(window.ARCHIVED_DRINKS) ? window.ARCHIVED_DRINKS : [];
+  const archivedDrinks = catalog.filter((drink) => drink.archive === true);
   archivesRoot.innerHTML = `
     <section class="menu-section section-block">
       <h2>Archive Collection</h2>

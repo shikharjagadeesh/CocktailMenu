@@ -1,0 +1,151 @@
+// Only true shows a drink in a section. Omit or disable all flags to hide it.
+// Each section follows file order. The optional secret flag controls the locked menu.
+window.DRINKS = [
+  {
+    name: "Key Lime Pie",
+    description: "Creamy tart dessert cocktail energy.",
+    ingredients: ["gin", "plum i suppose", "wintermelon", "lime", "heavy cream", "egg white", "club soda"],
+    signature: true,
+  },
+  {
+    name: "Velvet Peel",
+    description: "Banana-forward rich aged spirit blend.",
+    ingredients: ["rum", "cognac", "creme de banane", "banana"],
+    archive: true,
+  },
+  {
+    name: "Bourbon & Passionfruit",
+    description: "Tangy tropical cocoa cream finish.",
+    ingredients: ["bourbon", "creme de cacao", "passionfruit puree", "lemon", "milk"],
+    archive: true,
+  },
+  {
+    name: "Breakfast Royal",
+    description: "Tea, coffee, pandan morning dessert.",
+    ingredients: ["vodka", "coffee liqueur", "orgeat", "sencha", "pandan", "lemon", "milk"],
+    archive: true,
+  },
+  {
+    name: "Melon Cream Soda",
+    description: "Fruity fizzy creamy summer highball.",
+    ingredients: ["shochu", "vanilla liqueur", "honeydew", "agave", "lime", "soda", "milk"],
+    signature: true,
+    archive: true,
+  },
+  {
+    name: "Yuzu Choco",
+    description: "Bright citrus cocoa with bitter herbal edges.",
+    ingredients: ["barley shochu", "yuzu sake", "creme de cacao", "suze"],
+    signature: true,
+  },
+  {
+    name: "Tea Ceremony",
+    description: "Toasty cacao matcha old fashioned.",
+    ingredients: ["nikka coffey grain whisky", "creme de cacao", "coconut water", "matcha"],
+    classic: true,
+  },
+  {
+    name: "White Noise",
+    description: "Floral aperitif sparkle, crisp finish.",
+    ingredients: ["cocchi americano", "elderflower liqueur", "jasmine liqueur", "soda"],
+    classic: true,
+  },
+  {
+    name: "Banana Hammock",
+    description: "Nutty banana citrus island sour.",
+    ingredients: ["rum", "creme de banane", "lime"],
+    classic: true,
+  },
+  {
+    name: "Bamboo Grove",
+    description: "Bright yuzu nutty matcha depth.",
+    ingredients: ["gin", "yuzu", "orgeat", "matcha"],
+    signature: false,
+    classic: false,
+    archive: false,
+    secret: false,
+  },
+  {
+    name: "Corny Margarita",
+    description: "Toasty corn citrus agave snap.",
+    ingredients: ["tequila", "nixta corn liqueur", "lime", "agave"],
+    classic: true,
+  },
+  {
+    name: "Sesame Whiskey Sour",
+    description: "Nutty citrus classic whiskey sour.",
+    ingredients: ["sesame oil washed whiskey", "lemon juice", "simple syrup", "egg white"],
+    signature: false,
+    classic: false,
+    archive: false,
+    secret: false,
+  },
+  {
+    name: "Last Word",
+    description: "Herbal cherry citrus classic balance.",
+    ingredients: ["gin", "maraschino liqueur", "luxardo del santo", "lime"],
+    classic: true,
+  },
+  {
+    name: "Chocolate Negroni",
+    description: "Bitter chocolate botanical stirred classic.",
+    ingredients: ["gin", "campari", "sweet vermouth", "creme de cacao"],
+    signature: false,
+    classic: false,
+    archive: false,
+    secret: false,
+  },
+  {
+    name: "Yuzu Negroni",
+    description: "Bright bitter citrus aromatic twist.",
+    ingredients: ["gin", "suze", "cocchi americano", "yuzu sake"],
+    classic: true,
+  },
+  {
+    name: "Green Negroni",
+    description: "Herbal melon bittersweet green profile.",
+    ingredients: ["gin", "dry vermouth", "cocchi americano", "midori", "green chartreuse"],
+    classic: true,
+  },
+  {
+    name: "Lychee Negroni",
+    description: "Floral lychee bittersweet aromatic twist.",
+    ingredients: ["gin", "shochu", "elderflower liqueur", "lychee liqueur", "vermouth"],
+    classic: true,
+  },
+  {
+    name: "Tokyo Tea +",
+    description: "Bold multi-spirit citrus melon fizz.",
+    ingredients: ["rum", "gin", "tequila", "mezcal", "midori", "yuzu", "agave", "soda"],
+    classic: true,
+  },
+  {
+    name: "Oolong-ing",
+    description: "Tea-forward, mellow, bright citrus.",
+    ingredients: ["japanese whiskey", "umeshu", "milk oolong", "lemon", "milk"],
+    archive: true,
+  },
+  {
+    name: "French Toast",
+    description: "Toasty brunch vibes, silky finish.",
+    ingredients: ["vodka", "maple syrup", "brioche", "eggs", "milk", "coconut water"],
+    archive: true,
+  },
+  {
+    name: "Citron Meringue",
+    description: "Lemony custard richness, velvety body.",
+    ingredients: ["brown butter vodka", "lemon juice", "vanilla syrup", "lemon curd", "milk"],
+    archive: true,
+  },
+  {
+    name: "Japanese Cold Noodle",
+    description: "Tropical savory citrus refreshing profile.",
+    ingredients: ["white rum", "coconut", "pineapple", "cucumber", "lime", "sesame"],
+    archive: true,
+  },
+];
+
+window.SECRET_MENU = {
+  password: "noodles",
+  title: "Secret Menu",
+};
